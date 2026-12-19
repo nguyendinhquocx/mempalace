@@ -12,9 +12,6 @@ on:
       - '.codex-plugin/plugin.json'
       - '.github/workflows/version-guard.yml'
 
-permissions:
-  contents: read
-
 jobs:
   check-versions:
     runs-on: ubuntu-latest
